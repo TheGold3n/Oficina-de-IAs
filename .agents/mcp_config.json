@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "oficina-local": {
+      "command": "python",
+      "args": [
+        "-u",
+        ".oficina/servidor_mcp.py"
+      ],
+      "cwd": ".",
+      "timeoutSeconds": 1260
+    }
+  }
+}

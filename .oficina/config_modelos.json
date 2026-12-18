@@ -1,0 +1,53 @@
+{
+  "director": [
+    "agy",
+    "--model",
+    "gemini-4-hydrogen-medium",
+    "--mode",
+    "accept-edits",
+    "-p",
+    "{prompt}"
+  ],
+  "arquitecto": [
+    "agy",
+    "--model",
+    "gemini-4-carbon-high",
+    "--mode",
+    "accept-edits",
+    "-p",
+    "{prompt}"
+  ],
+  "qa": [
+    "agy",
+    "--model",
+    "gemini-4-neon-medium",
+    "--mode",
+    "accept-edits",
+    "-p",
+    "{prompt}"
+  ],
+  "rescate": [
+    "agy",
+    "--model",
+    "gemini-4-neon-high",
+    "--mode",
+    "accept-edits",
+    "-p",
+    "{prompt}"
+  ],
+  "_futuro_claude": {
+    "qa": [
+      "claude",
+      "--model",
+      "sonnet",
+      "-p"
+    ],
+    "rescate": [
+      "claude",
+      "--model",
+      "opus",
+      "-p"
+    ]
+  },
+  "_uso": "Cambia la lista del rol para usar otro proveedor o modelo. Un argumento {prompt} recibe el prompt completo. Si se omite, el prompt se envía por stdin. Comprueba que tu CLI use tu cuenta o tu proveedor previsto."
+}
